@@ -1,0 +1,8 @@
+{
+  "name": "M5 Media (StickC Plus2)",
+  "version": "0.2",
+  "new_install_prompt_erase": true,
+  "builds": [
+    { "chipFamily": "ESP32", "parts": [ { "path": "m5media.bin", "offset": 0 } ] }
+  ]
+}
